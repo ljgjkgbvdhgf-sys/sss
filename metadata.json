@@ -1,0 +1,5 @@
+{
+  "name": "Hindi MP3 to Text Converter",
+  "description": "An application to convert Hindi speech from MP3 files into English (Romanized) text using the Gemini API.",
+  "requestFramePermissions": []
+}
